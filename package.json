@@ -17,9 +17,6 @@
     "type": "git",
     "url": "git+https://github.com/ahnafnafee/modelfile-syntax.git"
   },
-  "sponsor": {
-    "url": "https://www.ahnafnafee.dev"
-  },
   "icon": "images/icon.png",
   "galleryBanner": {
     "color": "#0a0a0a",
